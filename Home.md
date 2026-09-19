@@ -13,6 +13,10 @@ This project is a fork of [danielFHcode/typst-screenplay](https://github.com/dan
 - [[API Reference]]
 - [[Release History]]
 
+## Sample screenplay
+
+Download the compiled [example screenplay](./example.pdf) to see the package output as a PDF. The source is available in the repository as [`example.typ`](https://github.com/izzyboyno/typst-screenplay/blob/master/example.typ).
+
 ## Quick example
 
 ```typ
